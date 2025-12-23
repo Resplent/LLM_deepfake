@@ -1,0 +1,40 @@
+epoch: 1 train loss: 0.0074997454004492176 train_acc: tensor(0.7589, device='cuda:0')
+epoch:1 test loss: 0.005502019662942205 test_acc: tensor(0.8464, device='cuda:0')
+epoch:1 test F1 (frame): 0.6559726962457337
+epoch:1epoch_auc:0.8554183673469388
+epoch: 2 train loss: 0.0037402978538383924 train_acc: tensor(0.8940, device='cuda:0')
+epoch:2 test loss: 0.005132751344215303 test_acc: tensor(0.8571, device='cuda:0')
+epoch:2 test F1 (frame): 0.7661383124837595
+epoch:2epoch_auc:0.9084183673469388
+epoch: 3 train loss: 0.002175579131499669 train_acc: tensor(0.9417, device='cuda:0')
+epoch:3 test loss: 0.005730274293039526 test_acc: tensor(0.8500, device='cuda:0')
+epoch:3 test F1 (frame): 0.7676909569798067
+epoch:3epoch_auc:0.9175714285714285
+epoch: 4 train loss: 0.0007337992901502307 train_acc: tensor(0.9827, device='cuda:0')
+epoch:4 test loss: 0.0075053188861125995 test_acc: tensor(0.8881, device='cuda:0')
+epoch:4 test F1 (frame): 0.8168083447789449
+epoch:4epoch_auc:0.9368469387755103
+epoch: 5 train loss: 0.00046669495312566734 train_acc: tensor(0.9892, device='cuda:0')
+epoch:5 test loss: 0.006705055510004361 test_acc: tensor(0.8798, device='cuda:0')
+epoch:5 test F1 (frame): 0.8026862026862027
+epoch:5epoch_auc:0.9398061224489797
+epoch: 6 train loss: 0.0003995760596317691 train_acc: tensor(0.9909, device='cuda:0')
+epoch:6 test loss: 0.005569450601580597 test_acc: tensor(0.9048, device='cuda:0')
+epoch:6 test F1 (frame): 0.8275844374429131
+epoch:6epoch_auc:0.9441836734693877
+epoch: 7 train loss: 0.00012006231715269868 train_acc: tensor(0.9974, device='cuda:0')
+epoch:7 test loss: 0.008456963291835217 test_acc: tensor(0.8917, device='cuda:0')
+epoch:7 test F1 (frame): 0.8098502732593862
+epoch:7epoch_auc:0.9408647959183674
+epoch: 8 train loss: 0.00010337498939087033 train_acc: tensor(0.9976, device='cuda:0')
+epoch:8 test loss: 0.007637558318674564 test_acc: tensor(0.9095, device='cuda:0')
+epoch:8 test F1 (frame): 0.8281635245857513
+epoch:8epoch_auc:0.9452627551020407
+epoch: 9 train loss: 0.00010295338003940351 train_acc: tensor(0.9977, device='cuda:0')
+epoch:9 test loss: 0.009379532152698154 test_acc: tensor(0.8881, device='cuda:0')
+epoch:9 test F1 (frame): 0.8112377600979193
+epoch:9epoch_auc:0.9387448979591837
+epoch: 10 train loss: 2.1609879603639182e-05 train_acc: tensor(0.9996, device='cuda:0')
+epoch:10 test loss: 0.009422380063638446 test_acc: tensor(0.9000, device='cuda:0')
+epoch:10 test F1 (frame): 0.824956586454974
+epoch:10epoch_auc:0.9414260204081633

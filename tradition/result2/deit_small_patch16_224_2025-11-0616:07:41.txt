@@ -1,0 +1,60 @@
+epoch: 1 train loss: 0.009296563254712627 train_acc: tensor(0.6863, device='cuda:0')
+epoch:1 test loss: 0.00653508859021323 test_acc: tensor(0.8310, device='cuda:0')
+epoch:1 test F1 (frame): 0.5747532941646227
+epoch:1epoch_auc:0.7793979591836735
+epoch: 2 train loss: 0.0061154412004605745 train_acc: tensor(0.8112, device='cuda:0')
+epoch:2 test loss: 0.00690063727753503 test_acc: tensor(0.7845, device='cuda:0')
+epoch:2 test F1 (frame): 0.6698908972480053
+epoch:2epoch_auc:0.8243571428571429
+epoch: 3 train loss: 0.00399832445009099 train_acc: tensor(0.8849, device='cuda:0')
+epoch:3 test loss: 0.006634038952844483 test_acc: tensor(0.8131, device='cuda:0')
+epoch:3 test F1 (frame): 0.6947723869456639
+epoch:3epoch_auc:0.8284183673469387
+epoch: 4 train loss: 0.0014531671435503621 train_acc: tensor(0.9641, device='cuda:0')
+epoch:4 test loss: 0.008627043189924388 test_acc: tensor(0.8321, device='cuda:0')
+epoch:4 test F1 (frame): 0.7190108917679492
+epoch:4epoch_auc:0.8456556122448979
+epoch: 5 train loss: 0.0006934842383899625 train_acc: tensor(0.9844, device='cuda:0')
+epoch:5 test loss: 0.011314924487045833 test_acc: tensor(0.8226, device='cuda:0')
+epoch:5 test F1 (frame): 0.7045597784906489
+epoch:5epoch_auc:0.8388724489795918
+epoch: 6 train loss: 0.0006708119961147941 train_acc: tensor(0.9846, device='cuda:0')
+epoch:6 test loss: 0.008709171698206947 test_acc: tensor(0.8500, device='cuda:0')
+epoch:6 test F1 (frame): 0.7115101560200177
+epoch:6epoch_auc:0.8605688775510203
+epoch: 7 train loss: 0.0001312266031213097 train_acc: tensor(0.9976, device='cuda:0')
+epoch:7 test loss: 0.011020925392707189 test_acc: tensor(0.8667, device='cuda:0')
+epoch:7 test F1 (frame): 0.7451787648970748
+epoch:7epoch_auc:0.8591964285714286
+epoch: 8 train loss: 2.5355798384260887e-05 train_acc: tensor(0.9997, device='cuda:0')
+epoch:8 test loss: 0.013581154069730214 test_acc: tensor(0.8619, device='cuda:0')
+epoch:8 test F1 (frame): 0.7344061753835083
+epoch:8epoch_auc:0.8606938775510204
+epoch: 9 train loss: 5.781906042659469e-06 train_acc: tensor(0.9999, device='cuda:0')
+epoch:9 test loss: 0.012534610770845098 test_acc: tensor(0.8655, device='cuda:0')
+epoch:9 test F1 (frame): 0.7420925499743234
+epoch:9epoch_auc:0.8622882653061225
+epoch: 10 train loss: 4.856340534959515e-06 train_acc: tensor(0.9999, device='cuda:0')
+epoch:10 test loss: 0.012761537981263938 test_acc: tensor(0.8655, device='cuda:0')
+epoch:10 test F1 (frame): 0.7420925499743234
+epoch:10epoch_auc:0.8622627551020408
+epoch: 11 train loss: 3.833597952331003e-06 train_acc: tensor(0.9999, device='cuda:0')
+epoch:11 test loss: 0.013029344708082221 test_acc: tensor(0.8631, device='cuda:0')
+epoch:11 test F1 (frame): 0.7358570018402508
+epoch:11epoch_auc:0.8625535714285715
+epoch: 12 train loss: 2.3601237454957215e-06 train_acc: tensor(1.0000, device='cuda:0')
+epoch:12 test loss: 0.014478666264386405 test_acc: tensor(0.8607, device='cuda:0')
+epoch:12 test F1 (frame): 0.7277796089532478
+epoch:12epoch_auc:0.8618061224489795
+epoch: 13 train loss: 4.423094779216513e-06 train_acc: tensor(1.0000, device='cuda:0')
+epoch:13 test loss: 0.013280090050544199 test_acc: tensor(0.8643, device='cuda:0')
+epoch:13 test F1 (frame): 0.7389853792562064
+epoch:13epoch_auc:0.8627219387755102
+epoch: 14 train loss: 1.5629854703032932e-06 train_acc: tensor(1., device='cuda:0')
+epoch:14 test loss: 0.014713973942257109 test_acc: tensor(0.8655, device='cuda:0')
+epoch:14 test F1 (frame): 0.7420925499743234
+epoch:14epoch_auc:0.8630586734693879
+epoch: 15 train loss: 1.4511616683201057e-06 train_acc: tensor(1., device='cuda:0')
+epoch:15 test loss: 0.013538125199911953 test_acc: tensor(0.8643, device='cuda:0')
+epoch:15 test F1 (frame): 0.7389853792562064
+epoch:15epoch_auc:0.863201530612245

@@ -1,0 +1,15 @@
+[
+{
+    "id": "identity_5138",
+    "conversations": [
+      {
+        "from": "user",
+        "value": "<|vision_start|>/data1/FF++_c23/train_real/746/0417.png<|vision_end|>"
+      },
+      {
+        "from": "assistant",
+        "value": "This is a real image shoted from real world!"
+      }
+    ]
+}
+]
